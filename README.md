@@ -4,6 +4,6 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,github" />
+    <img src="https://skillicons.dev/icons?i=java,github,linkedin" />
   </a>
 </p>
