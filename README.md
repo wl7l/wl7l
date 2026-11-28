@@ -12,3 +12,7 @@ Studying a Bachelor's Degree in Computer Science (3th/8th semester) at Centro Un
     <img src="https://skillicons.dev/icons?i=java,js,ts,html" />
   </a>
 </p>
+
+### Languages
+
+🇧🇷 Portuguese — Native · 🇺🇸 English — Intermediate
