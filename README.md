@@ -15,4 +15,4 @@ Studying a Bachelor's Degree in Computer Science (3th/8th semester) at Centro Un
 
 ### Languages
 
-🇧🇷 Portuguese — Native · 🇺🇸 English — Intermediate
+`🇧🇷 Portuguese — Native` · `🇺🇸 English — Intermediate`
