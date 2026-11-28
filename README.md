@@ -3,7 +3,7 @@
 ### Skills
 
 <p align="left">
-  <a href="https://skillicons.dev">
+  <a
     <img src="https://skillicons.dev/icons?i=java" />
    <img src="https://skillicons.dev/icons?i=github" />
   <a href="https://www.linkedin.com/in/wilianfranca/">
