@@ -3,11 +3,13 @@
 ### Skills
 
 <p align="center">
-    <a href="https://skillicons.dev/"
+  <a href="https://skillicons.dev/">
     <img src="https://skillicons.dev/icons?i=java" />
-    <a
+  </a>
+  <a href="https://github.com/wl7l">
     <img src="https://skillicons.dev/icons?i=github" />
-    <a href="https://www.linkedin.com/in/wilianfranca/">
+  </a>
+  <a href="https://www.linkedin.com/in/wilianfranca/">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
 </p>
