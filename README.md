@@ -11,16 +11,16 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
   </a>
 </p>
 
-### 🚀 Featured Project
+### 🚀 Projeto em Destaque
 
-**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck)** — An app that analyzes suspicious texts, files and screenshots with **Google Gemini** and shows whether they look safe, suspicious or high-risk.
+**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck)** — Aplicativo que analisa textos, arquivos e prints suspeitos com **Google Gemini** e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
 
-- 🔍 AI analysis with a simple green / yellow / red result
-- 📚 Study materials about the most common digital scams
-- 🧠 AI-generated quizzes to test what you learned
-- ♿ Accessibility settings: dark mode, easy mode, larger text and high contrast
+- 🔍 Análise com IA e resultado simples por cores: verde, amarelo e vermelho
+- 📚 Materiais de estudo sobre os golpes digitais mais comuns
+- 🧠 Quiz com perguntas geradas por IA para testar o que você aprendeu
+- ♿ Acessibilidade: modo escuro, modo fácil, texto maior e alto contraste
 
-Started as a high-fidelity prototype in the Human-Computer Interaction course, it became an approved university extension project. Built with **Java (Swing)**, plus a **PWA** web version in HTML, CSS and JavaScript.
+Começou como um protótipo de alta fidelidade na UC de Interação Humano-Computador e se tornou um projeto de extensão aprovado na faculdade. Feito em **Java (Swing)**, com uma versão web **PWA** em HTML, CSS e JavaScript.
 
 ### 🌎 Languages
 
