@@ -13,7 +13,7 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
 
 ### 🚀 Projeto em Destaque (Em Desenvolvimento)
 
-**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck)** — Aplicativo que analisa textos, arquivos e prints suspeitos com **Google Gemini** e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
+**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck)** - Aplicativo que analisa textos, arquivos e prints suspeitos com **Google Gemini** e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
 
 - 🔍 Análise com IA e resultado simples por cores: verde, amarelo e vermelho
 - 📚 Materiais de estudo sobre os golpes digitais mais comuns
