@@ -24,7 +24,7 @@ Started as a high-fidelity prototype in the Human-Computer Interaction course, i
 
 ### 🌎 Languages
 
-🇧🇷 Portuguese — Native · 🇺🇸 English — Intermediate
+`🇧🇷 Portuguese — Native` · `🇺🇸 English — Intermediate`
 
 ### 📫 Contact
 
