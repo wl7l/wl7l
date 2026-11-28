@@ -2,6 +2,8 @@
 
 ### Skills
 
+Studying a Bachelor's Degree in Computer Science (3th/8th semester) at Centro Universitário UNA.
+
 <p align="left">
   <a href="https://skillicons.dev/">
     <img src="https://skillicons.dev/icons?i=windows" />
