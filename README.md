@@ -6,8 +6,10 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
 ### 🛠️ Skills
 
 <p align="left">
+  <a href="https://www.java.com/pt-br/">
+    <img src="https://skillicons.dev/icons?i=java" />
   <a href="https://skillicons.dev/">
-    <img src="https://skillicons.dev/icons?i=java,js,ts,html" />
+    <img src="https://skillicons.dev/icons?i=js,ts,html" />
   </a>
 </p>
 
