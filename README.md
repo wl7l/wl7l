@@ -6,28 +6,22 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
 ### 🛠️ Skills
 
 <p align="left">
-  <a href="https://www.java.com/pt-br/">
-    <img src="https://skillicons.dev/icons?i=java" />
-      <a href="https://www.javascript.com/pt-br/">
-    <img src="https://skillicons.dev/icons?i=js" />
-        <a href="https://www.typescriptlang.org/">
-    <img src="https://skillicons.dev/icons?i=ts" />
-  <a href="https://skillicons.dev/">
-      <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
-    <img src="https://skillicons.dev/icons?i=html" />
-  </a>
+  <a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" alt="Java" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" /></a>
 </p>
 
-### 🚀 Projeto em Destaque (Em Desenvolvimento)
+### 🚀 Featured Project (In Development)
 
-**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck)** - Aplicativo que analisa textos, arquivos e prints suspeitos com Inteligência Artificial e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
+**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck-ComIA)** — An app that uses Artificial Intelligence to analyze suspicious texts, files and screenshots, and shows whether the content looks safe, suspicious or high-risk.
 
-- 🔍 Análise com IA e resultado simples por cores: verde, amarelo e vermelho
-- 📚 Materiais de estudo sobre os golpes digitais mais comuns
-- 🧠 Quiz com perguntas geradas por IA para testar o que você aprendeu
-- ♿ Acessibilidade: modo escuro, modo fácil, texto maior e alto contraste
+- 🔍 AI analysis with a simple color-coded result: green, yellow and red
+- 📚 Study materials about the most common online scams
+- 🧠 Quiz with AI-generated questions to test what you've learned
+- ♿ Accessibility: dark mode, easy mode, larger text and high contrast
 
-Começou como um protótipo de alta fidelidade na UC de Interação Humano-Computador e se tornou um projeto de extensão aprovado na faculdade. Feito em **Java (Swing)**, com uma versão web **PWA** em HTML, CSS e JavaScript.
+It started as a high-fidelity prototype in the Human-Computer Interaction course and became an approved university extension project. Built with **Java (Swing)**, plus a **PWA** web version in HTML, CSS and JavaScript.
 
 ### 🌎 Languages
 
@@ -37,6 +31,6 @@ Começou como um protótipo de alta fidelidade na UC de Interação Humano-Compu
 
 <p align="left">
   <a href="https://www.linkedin.com/in/wilianfranca/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
 </p>
