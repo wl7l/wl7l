@@ -12,16 +12,16 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" alt="HTML" /></a>
 </p>
 
-### 🚀 Featured Project (In Development)
+### 🚀 Projeto em destaque (em desenvolvimento)
 
-**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck-ComIA)** — An app that uses Artificial Intelligence to analyze suspicious texts, files and screenshots, and shows whether the content looks safe, suspicious or high-risk.
+**[🛡️ SecureCheck](https://github.com/wl7l/SecureCheck-ComIA)** — Um aplicativo que usa Inteligência Artificial para analisar textos, arquivos e capturas de tela suspeitos e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
 
-- 🔍 AI analysis with a simple color-coded result: green, yellow and red
-- 📚 Study materials about the most common online scams
-- 🧠 Quiz with AI-generated questions to test what you've learned
-- ♿ Accessibility: dark mode, easy mode, larger text and high contrast
+- 🔍 Análise de IA com um resultado simples codificado por cores: verde, amarelo e vermelho
+- 📚 Estude materiais sobre os golpes online mais comuns
+- 🧠 Questionário com perguntas geradas por IA para testar o que você aprendeu
+- ♿ Acessibilidade: modo escuro, modo fácil, texto maior e alto contraste
 
-It started as a high-fidelity prototype in the Human-Computer Interaction course and became an approved university extension project. Built with **Java (Swing)**, plus a **PWA** web version in HTML, CSS and JavaScript.
+Começou como um protótipo de alta fidelidade no curso de Interação Humano-Computador e se tornou um projeto de extensão universitária aprovado. Construído com **Java (Swing)**, além de uma versão web **PWA** em HTML, CSS e JavaScript.
 
 ### 🌎 Languages
 
