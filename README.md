@@ -8,8 +8,13 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
 <p align="left">
   <a href="https://www.java.com/pt-br/">
     <img src="https://skillicons.dev/icons?i=java" />
+      <a href="https://www.javascript.com/pt-br/">
+    <img src="https://skillicons.dev/icons?i=js" />
+        <a href="https://www.typescriptlang.org/">
+    <img src="https://skillicons.dev/icons?i=ts" />
   <a href="https://skillicons.dev/">
-    <img src="https://skillicons.dev/icons?i=js,ts,html" />
+      <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
+    <img src="https://skillicons.dev/icons?i=html" />
   </a>
 </p>
 
