@@ -37,7 +37,6 @@ Começou como um protótipo de alta fidelidade no curso de Interação Humano-Co
   </a>
   <a href="https://www.linkedin.com/in/wilianfranca/">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
 </p>
 
 🌐 [wilianfranca.com.br](https://wilianfranca.com.br/#contato)
