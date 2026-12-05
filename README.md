@@ -3,6 +3,8 @@
 Computer Science student (3rd of 8 semesters) at **Centro Universitário UNA**, based in Minas Gerais, Brazil.
 I enjoy building practical apps with **Java** and **web technologies**, and I'm currently working on **SecureCheck**, an AI-powered app that helps people protect themselves from online scams.
 
+🌐 **Website:** [wilianfranca.com.br](https://wilianfranca.com.br/#contato)
+
 ### 🛠️ Skills
 
 <p align="left">
@@ -30,7 +32,12 @@ Começou como um protótipo de alta fidelidade no curso de Interação Humano-Co
 ### 📫 Contact
 
 <p align="left">
+  <a href="https://wilianfranca.com.br/#contato">
+    <img src="https://skillicons.dev/icons?i=chrome" alt="Website" />
+  </a>
   <a href="https://www.linkedin.com/in/wilianfranca/">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
 </p>
+
+🌐 [wilianfranca.com.br](https://wilianfranca.com.br/#contato)
