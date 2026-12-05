@@ -16,7 +16,7 @@ I enjoy building practical apps with **Java** and **web technologies**, and I'm 
 
 ### 🚀 Projeto em destaque (em desenvolvimento)
 
-**[🛡️ SecureCheck](https://wilianfranca.com.br/projetos/SecureCheck-IA)** — Um aplicativo que usa Inteligência Artificial para analisar textos, arquivos e capturas de tela suspeitos e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
+**[🛡️ SecureCheck](https://wilianfranca.com.br/projetos/SecureCheck-IA)** - Um aplicativo que usa Inteligência Artificial para analisar textos, arquivos e capturas de tela suspeitos e mostra se o conteúdo parece seguro, suspeito ou de alto risco.
 
 - 🔍 Análise de IA com um resultado simples codificado por cores: verde, amarelo e vermelho
 - 📚 Estude materiais sobre os golpes online mais comuns
